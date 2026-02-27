@@ -1,0 +1,5 @@
+{
+  "name": "CropCare AI",
+  "description": "A crop disease prediction and analysis tool powered by Deep Learning and AI integration. Upload images of crops to get structured analysis, precautions, and treatment recommendations.",
+  "requestFramePermissions": []
+}
